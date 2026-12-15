@@ -9,5 +9,6 @@ router.post("/auth/login", UserController.login)
 
 router.get("/profile", auth.authUser, UserController.getMe)
 router.patch("/profile", auth.authUser, UserController.changeMe)
+router.delete("/profile", auth.authUser, UserController.deleteMe)
 
 export default router
